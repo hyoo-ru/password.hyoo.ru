@@ -1,6 +1,6 @@
 {
   "name": "hyoo_password",
-  "version": "0.0.1",
+  "version": "0.0.20261221163758",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_password",
     "$hyoo",
@@ -236,9 +240,5 @@
     "$mol_crypto_restack",
     "$mol_offline_install",
     "$mol_offline"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
