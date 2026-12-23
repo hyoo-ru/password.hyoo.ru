@@ -1,6 +1,6 @@
 {
   "name": "hyoo_password",
-  "version": "0.0.20261222144742",
+  "version": "0.0.20261223143901",
   "exports": {
     "node": {
       "import": "./node.mjs",
